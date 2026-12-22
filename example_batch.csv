@@ -1,0 +1,9 @@
+age,sex,race_ethnicity,education,hypertension,high_cholesterol,coronary_heart_disease,heart_attack,diabetes,bmi_category,smoking_status
+80.0,Male,NH White,Some college / AA,0.0,0.0,0.0,0.0,0.0,Obese,Former smoker
+52.0,Male,NH White,College graduate or above,0.0,1.0,0.0,0.0,0.0,Overweight,Never smoker
+27.0,Male,NH Asian,College graduate or above,0.0,0.0,0.0,0.0,0.0,Overweight,Never smoker
+25.0,Male,NH Asian,College graduate or above,0.0,0.0,0.0,0.0,0.0,Healthy weight,Current some day smoker
+40.0,Male,NH White,Some college / AA,0.0,0.0,0.0,0.0,0.0,Obese,Never smoker
+49.0,Female,NH White,College graduate or above,0.0,1.0,0.0,0.0,0.0,Obese,Former smoker
+20.0,Female,NH Black,Some college / AA,0.0,0.0,0.0,0.0,0.0,Obese,Never smoker
+49.0,Male,NH White,High school / GED,0.0,1.0,0.0,0.0,0.0,Overweight,Never smoker
